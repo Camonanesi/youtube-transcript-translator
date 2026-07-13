@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #18201f;
+  --muted: #66706e;
+  --line: #d9dfdc;
+  --surface: #ffffff;
+  --canvas: #f4f6f5;
+  --accent: #da4f36;
+  --accent-dark: #b73825;
+  --green: #176b52;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--canvas);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--ink);
+  background:
+    linear-gradient(rgba(24, 32, 31, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(24, 32, 31, 0.035) 1px, transparent 1px),
+    var(--canvas);
+  background-size: 32px 32px;
+  font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+  letter-spacing: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 3px solid rgba(218, 79, 54, 0.25);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: #fff;
+  background: var(--accent);
+}
+
+@keyframes progress-slide {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(280%); }
+}
+
+.progress-indeterminate {
+  animation: progress-slide 1.5s ease-in-out infinite;
+}
